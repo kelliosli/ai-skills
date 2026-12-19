@@ -1,0 +1,11 @@
+{
+  "name": "personal-ai-skills",
+  "version": "1.0.0",
+  "description": "Personal collection of reusable AI skills",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Personal AI Skills",
+    "shortDescription": "My reusable AI workflows",
+    "longDescription": "Skills for software development, research, design and academic tasks."
+  }
+}
